@@ -1,0 +1,16 @@
+[versions]
+spotless = "8.3.0"
+junit = "6.0.3"
+assertj = "3.27.7"
+checkstyle = "13.3.0"
+jacoco = "0.8.14"
+java = "21"
+
+[libraries]
+junit-bom = { group = "org.junit", name = "junit-bom", version.ref = "junit" }
+junit-jupiter = { group = "org.junit.jupiter", name = "junit-jupiter" }
+junit-platform-launcher = { group = "org.junit.platform", name = "junit-platform-launcher" }
+assertj-core = { group = "org.assertj", name = "assertj-core", version.ref = "assertj" }
+
+[plugins]
+spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
