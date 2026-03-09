@@ -1,5 +1,5 @@
 plugins {
-    java
+    `java-library`
     jacoco
     checkstyle
     alias(libs.plugins.spotless)
@@ -11,14 +11,11 @@ java {
     }
 }
 
-tasks.jar {
-    archiveBaseName.set("persistence-lens-core")
-}
-
 dependencies {
+    testRuntimeOnly(libs.junit.platform.launcher)
+
     testImplementation(platform(libs.junit.bom))
     testImplementation(libs.junit.jupiter)
-    testRuntimeOnly(libs.junit.platform.launcher)
     testImplementation(libs.assertj.core)
 }
 
